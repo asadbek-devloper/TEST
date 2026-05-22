@@ -1,0 +1,2417 @@
+*Geodeziya” so’zining ma’nosini ayting?
++Yer bo’lish
+=Yer o’lchash
+=Yer qazish
+=Yer tuzish
+
+*“Geodeziya” fani qanday maxsus fanlarga bo’linadi?
++11 ta
+=13 ta
+=15 ta
+=9 ta
+
+*“Muhandislik geodeziyasi” fani nima bilan shug’ullanadi
++Turli xil muhandislik qidiruv ishlarida, bino va inshootlar qurish hamda ulardan foydalanishda geodezik ishlarni tashkil etish va bajarish bilan shug’ullanadi
+=Xalq xo’jaligining turli tarmoqlarida geodezik ishlarni bajarish bilan shug’ullanadi
+=Yerni shakli va kattaligi hamda gravitasion maydonini, yer yuzidagi nuqtalarning yagona koordinata sistemasida aniqlash bilan shug’ullanad
+=Yerni shaklini aniqlash, materiklardan dunyo okeanidagi orollarga nuqta koordinata-larini uzatish bilan shug’ullanadi
+
+*“Amaliy geodeziya” fani nima bilan shug’ullanadi?
++Xalq xo’jaligining turli tarmoqlarida geodezik ishlarni bajarish bilan shug’ullanadi
+=Turli xil muhandislik qidiruv ishlarida, bino va inshootlar qurish hamda ulardan foydalanishda geodezik ishlarni tashkil etish va bajarish bilan shug’ullanadi.
+=Yerni shakli va kattaligi hamda gravitasion maydonini, yer yuzidagi nuqtalarning yagona koordinata sistemasida aniqlash bilan shug’ullanadi.
+=Yerni shaklini aniqlash, materiklardan dunyo okeanidagi orollarga nuqta koordinata-larini uzatish bilan shug’ullanadi.
+
+*Oliy geodeziya” fani nima bilan shug’ullanadi?
++Yerni shakli va kattaligi hamda gravitasion maydonini, yer yuzidagi nuqtalarning yagona koordinata sistemasida aniqlash bilan shug’ullanadi
+=Turli xil muhandislik qidiruv ishlarida, bino va inshootlar qurish hamda ulardan foydalanishda geodezik ishlarni tashkil etish va bajarish bilan shug’ullanadi
+=Xalq xo’jaligining turli tarmoqlarida geodezik ishlarni bajarish bilan shug’ullanadi
+=Yerni shaklini aniqlash, materiklardan dunyo okeanidagi orollarga nuqta koordinata-larini uzatish bilan shug’ullanadi
+
+*“Kosmik geodeziya” fani nima bilan shug’ullanadi?
++Yerni shaklini aniqlash, materiklardan dunyo okeanidagi orollarga nuqta koordinata-larini uzatish bilan shug’ullanadi
+=Turli xil muhandislik qidiruv ishlarida, bino va inshootlar qurish hamda ulardan foydalanishda geodezik ishlarni tashkil etish va bajarish bilan shug’ullanadi
+=Xalq xo’jaligining turli tarmoqlarida geodezik ishlarni bajarish bilan shug’ullanadi
+=Yerni shakli va kattaligi hamda gravitasion maydonini, yer yuzidagi nuqtalarning yagona koordinata sistemasida aniqlash bilan shug’ullanadi
+
+*“Radiogeodeziya” fani nima bilan shug’ullanadi?
++Yer yuzidagi nuqtalarning  koordinatalarini aniqlash, radiogeodezik asboblar bilan masofalarni  o’lchash bilan shug’ullanadi
+=Quyosh sistemasidagi planetalarni shakli va  kattaligi hamda ularni yuzasining kartasini tuzish bilan shug’ullanadi
+=Oyni shakli va  kattaligi hamda oy yuzasining kartasini tuzish bilan shug’ullanadi
+=Shaxta, tunnel, metro va yer osti inshootlarini qurishda, yer bag’rida o’lchash bilan shug’ullanadi
+
+*“Planegeodeziya” fani nima bilan shug’ullanadi
++Quyosh sistemasidagi planetalarni shakli va  kattaligi hamda ularni yuzasining kartasini tuzish bilan shug’ullanadi
+=Yer yuzidagi nuqtalarning  koordinatalarini aniqlash, radiogeodezik asboblar bilan masofalarni  o’lchash bilan shug’ullanadi
+=Oyni shakli va  kattaligi hamda oy yuzasining kartasini tuzish bilan shug’ullanadi
+=Shaxta, tunnel, metro va yer osti inshootlarini qurishda, yer bag’rida o’lchash bilan shug’ullanadi
+
+*“Selenogeodeziya” fani nima bilan shug’ullanadi?
++Oyni shakli va  kattaligi hamda oy yuzasining kartasini tuzish bilan shug’ullanadi
+=Yer yuzidagi nuqtalarning  koordinatalarini aniqlash, radiogeodezik asboblar bilan masofalarni  o’lchash bilan shug’ullanadi
+=Quyosh sistemasidagi planetalarni shakli va  kattaligi hamda ularni yuzasining kartasini tuzish bilan shug’ullanadi
+=Shaxta, tunnel, metro va yer osti inshootlarini qurishda, yer bag’rida o’lchash bilan shug’ullanadi
+
+*“Marksheyderiya” fani nima bilan shug’ullanadi
++Shaxta, tunnel, metro va yer osti inshootlarini qurishda, yer bag’rida o’lchash bilan shug’ullanadi
+=Yer yuzidagi nuqtalarning  koordinatalarini aniqlash, radiogeodezik asboblar bilan masofalarni  o’lchash bilan shug’ullanadi
+=Quyosh sistemasidagi planetalarni shakli va  kattaligi hamda ularni yuzasining kartasini tuzish bilan shug’ullanadi
+=Oyni shakli va  kattaligi hamda oy yuzasining kartasini tuzish bilan shug’ullanadi
+
+*“Kartografiya” fani nima bilan shug’ullanadi?
++Yer yuzasini geografik kartalarini tuzish,  o’rganish va ulardan foydalanish bilan shug’ullanadi
+=Geodeziyaning topografik plan olish nazariyasi va amaliyoti bilan   shug’ullanadi
+=Joyni yerda olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+=Joyni samolyotdan olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+
+*“Fototopografiya” fani nima bilan shug’ullanadi?
++Joyni yerda olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+=Joyni samolyotdan olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+=Geodeziyaning topografik plan olish nazariyasi va amaliyoti bilan   shug’ullanadi
+=Joyni samolyotdan olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+ 
+*“Aerofototopografiya” fani nima bilan shug’ullanadi?
++Joyni samolyotdan olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+=Geodeziyaning topografik plan olish nazariyasi va amaliyoti bilan   shug’ullanadi
+=Geodeziyaning topografik plan olish nazariyasi va amaliyoti bilan   shug’ullanadi
+=Joyni yerda olingan suratlariga asoslanib topografik karta va planlar tuzish ishi  bilan   shug’ullanadi
+
+*“Geodeziya” fanining asosiy vazifasini ayting?
++Yerning shakli va kattaligini hamda gravitasion maydonini aniqlash
+=Yerning yuzasi va kattaligini hamda gravitasion maydonini aniqlash
+=Yerning radiusi va kattaligini hamda gravitasion maydonini aniqlash
+=Yerning radiusi va kattaligini hamda gravitasion maydonini aniqlash
+
+*Geodeziya dastlab qaysi mamlakatlarda rivojlangan?
++Misr, Arabiston, Xitoy, Hindiston va O’rta Osiyoda
+=Misr, Afrika, Arabiston, Xitoy, Hindiston va O’rta Osiyoda
+=Misr, Afrika, Arabiston, Xitoy, Hindiston va O’rta Osiyoda
+=Misr, Amerika, Arabiston, Xitoy, Hindiston va O’rta Osiyoda
+
+*Yer shari meridiani   yoyi uzunligi necha km.ga teng?
++111,8 km
+=121,8 km
+=131,8 km
+=141,8 km
+
+*1680 yilda yer ellipsoid shaklida ekanligini aytgan olim kim?
++Nyuton
+=Pifagor
+=Beruniy
+=Aristotel
+
+*Geodeziya fanining ahamiyatini ayting?
++Xalq ho’jaligini barcha sohalarida katta ahamiyatga ega
+=Xalq ho’jaligini ayrim sohalarida katta ahamiyatga ega
+=Qishloq ho’jaligini barcha sohalarida katta ahamiyatga ega
+=Qurilish sohalarida katta ahamiyatga ega
+
+*Geodeziya fanining ahamiyatini ayting?
++Xalq ho’jaligini barcha sohalarida katta ahamiyatga ega
+=Xalq ho’jaligini ayrim sohalarida katta ahamiyatga ega
+=Qishloq ho’jaligini barcha sohalarida katta ahamiyatga ega
+=Qurilish sohalarida katta ahamiyatga ega
+
+
+*Absolyut balandlik nima?
++Nuqtaning dengiz sathiga nisbatan balandligi absolyut balandlik deyiladi
+=Nuqtaning quruqlik sathiga nisbatan balandligi absolyut balandlik deyiladi
+=Nuqtaning ko’l sathiga nisbatan balandligi absolyut balandlik deyiladi
+=Nuqtaning ko’l sathiga nisbatan balandligi absolyut balandlik deyiladi
+
+*Nisbiy balandlik nima?
++Absolyut balandliklar o’rtasidagi farq nisbiy balandlik deyilad
+=Geodezikbalandliklar o’rtasidagi farq nisbiy balandlik deyiladi
+=Astronomik balandliklar o’rtasidagi farq nisbiy balandlik deyiladi
+=Geometrik balandliklar o’rtasidagi farq nisbiy balandlik deyiladi
+
+*Yer shari yuzasini necha foizini suv tashkil qiladi?
++71%
+=51%
+=41%
+=31%
+
+*Geodeziyada qo’llaniladigan koordinatalar sistemalarini ayting?
++Fazoviy to’g’ri burchakli, Gauss-Kryuger  to’g’ri burchakli,  o’g’ri burchakli yassi va Qutbiy koordinata sistemalari
+=Fazoviy to’g’ri burchakli, Geodezik  to’g’ri burchakli,  To’g’ri burchakli yassi va Qutbiy koordinata sistemalari
+=Fazoviy to’g’ri burchakli, Geometrik  to’g’ri burchakli,  To’g’ri burchakli yassi va Qutbiy koordinata sistemalari
+=Fazoviy to’g’ri burchakli, Astronomik  to’g’ri burchakli,  To’g’ri burchakli yassi va Qutbiy koordinata sistemalar
+
+*Gauss-Kryugerning to’g’ri burchakli koordinata sistemasidan qachon foydalaniladi?
++Katta territoriyalarni planini tasvirlashda
+=Kichik territoriyalarni planini tasvirlashda
+=Tog’liq rayonlarni planini tasvirlashda
+=Cho’l rayonlarni planini tasvirlashda
+
+*Zonali koordinatalar sistemasini  qo’llashda yer ellipsoidi nechta zonaga bo’linadi
++Har biri   dan 60 ta zonag
+=Har biri   dan 180 ta zonaga
+=Har biri   dan 180 ta zonaga
+=Har biri   dan 90 ta zonag
+
+*To’g’ri burchakli yassi koordinata sistemasidan qachon foydalaniladi?
++Kichik territoriyalarni planini tasvirlashda
+=Katta territoriyalarni planini tasvirlashda
+=Tog’liq rayonlarni planini tasvirlashda
+=Cho’l rayonlarni planini tasvirlashda
+
+*Koordinata o’qlari deb nimaga aytiladi
++O’zaro perpendikulyar ikki chiziqqa
+=O’zaro parallel ikki chiziqqa
+=O’zaro qiya ikki chiziqqa
+=O’zaro qarama-qarchi ikki chiziqqa
+
+*Koordinata boshi deb nimaga aytiladi?
++O’zaro perpendikulyar ikki chiziqning kesishgan nuqtasiga
+=O’zaro parallel ikki chiziqning kesishgan nuqtas
+=O’zaro qiya ikki chiziqning kesishgan nuqtasiga
+=O’zaro qarama-qarchi ikki chiziqning kesishgan nuqtasiga
+
+*Qutbiy koordinata sistemasidan qachon foydalaniladi?
++Kichik territoriyalarni  planini tasvirlashda va katta aniqlik talab etilmaydigan hisoblarda
+=Katta territoriyalarni planini tasvirlashda va katta aniqlik talab etilmaydigan hisoblarda
+=Tog’liq rayonlarni planini tasvirlashda
+=Cho’l rayonlarni planini tasvirlashd
+
+*Geografik kenglik deb nimaga aytiladi?
++Ekvator tekisligi bilan M nuqtadan tushirilgan shovun chizig’i orasidagi burchakga aytilad
+=Ixtiyoriy parallel tekisligi bilan M nuqtadan tushirilgan shovun chizig’i orasidagi burchakga aytiladi
+=Ekvator tekisligi bilan M nuqta meridian tekisligi orasida f burchagiga aytiladi
+=Bosh meridian tekisligi bilan M nuqtadan tushi-rilgan shovun chizig’i orasidagi burchakga aytiladi
+
+*Geografik uzoqlik 0 dan qanchagacha o’zgaradi?
++ gacha o’zgaradi
+= gacha o’zgarad
+= gacha o’zgaradi
+= gacha o’zgaradi
+
+*To’g’ri geodezik masala deb nimaga aytiladi?
++Biror nuqtaning koordinatalari,   boshqa nuqtagacha bo’lgan masofasi va oriyentirlash burchagi ma’lum bo’lsa, ikkinchi nuqtaning koordinatalarini aniqlashga to’g’ri geodezik masala deyiladi
+=Biror nuqtaning    boshqa nuqtagacha bo’lgan masofasi va oriyentirlash burchagi ma’lum bo’lsa, ikkinchi nuqtaning koordinatala-rini aniqlashga to’g’ri geodezik masala deyiladi
+=Biror nuqtaning koordinatalari va  oriyentirlash burchagi ma’lum bo’lsa, ikkinchi nuqtaning koordinatala-rini aniqlashga to’g’ri geodezik masala deyiladi
+=Biror nuqtaning  oriyentirlash burchagi ma’lum bo’lsa, ikkinchi nuqtaning koordinatala-rini aniqlashga to’g’ri geodezik masala deyiladi
+
+*Teskari geodezik masala deb nimaga aytiladi?
++Ikki nuqtaning tutashtiruvchi chiziqning gorizontal proyeksiyasini va oriyentirlash burchagini bu nuqtalarning ma’lum koordinatalari bo’yicha aniqlash teskari geodezik masala deyiladi
+=Ikki nuqtaning tutashtiruvchi chiziqning gorizontal proyeksiyasini va oriyentirlash burchagini bu nuqtalarning ma’lum rumb burchagi bo’yicha aniqlash teskari geodezik masala deyiladi
+=Ikki nuqtaning tutashtiruvchi chiziqning gorizontal proyeksiyasini va oriyentirlash burchagini bu nuqtalarning ma’lum haqiqiy azimut burchagi bo’yicha aniqlash teskari geodezik masala deyiladi
+=Ikki nuqtaning tutashtiruvchi chiziqning gorizontal proyeksiyasini va oriyentirlash burchagini bu nuqtalarning ma’lum direksion burchagi bo’yicha aniqlash teskari geodezik masala deyiladi
+
+
+
+*Oriyentirlash deb nimaga aytiladi?
++Joydagi biror chiziqning boshlang’ich deb qabul qilingan chiziqqa nisbatan yo’nalishini aniqlash shu chiziqni oriyentirlash deyiladi
+=Joydagi biror nuqtaning boshlang’ich deb qabul qilingan nuqtaga nisbatan yo’nalishini aniqlash shu nuqtani oriyentirlash deyiladi
+=Joydagi biror yuzaning boshlang’ich deb qabul qilingan yuzaga nisbatan yo’nalishini aniqlash shu yuzani oriyentirlash deyiladi
+=Joydagi biror belgining boshlang’ich deb qabul qilingan belgiga nisbatan yo’nalishini aniqlash shu belgini oriyentirlash deyilad
+
+*Azimut deb nimaga aytiladi?
++Meridianning shimoliy yo’nalishidan soat mili yo’li bo’yicha berilgan chiziqgacha bo’lgan gorizontal burchak
+=Meridian yaqin uchi-dan soat  yo’li yoki unga tes-kari yo’li bo’yicha berilgan chiziqgacha bo’lgan gorizontal burchak
+=Meridianning yaqin uchidan soat mili yo’li bo’yicha berilgan chiziqgacha bo’lgan gorizontal burcha
+=O’qi meridianning shimoliy yo’nalishidan soat mili yo’li bo’yicha berilgan chiziqgacha bo’lgan gorizontal burchak
+
+*Haqiqiy azimut deb nimaga aytiladi?
++Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib geografik meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga haqiqiy azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib magnit meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga haqiqiy azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib o’q meridian yoki unga parallel chiziq qabul qilinsa, ular orasidagi oriyentirlash burchagiga haqiqiy azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib rumb qabul qilinsa, ular orasidagi oriyentirlash burchagiga haqiqiy azimut deyiladi
+
+*Magnit azimut deb nimaga aytiladi?
++Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib magnit meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga magnit azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib  o’q meridian  qabul qilinsa, ular orasidagi oriyentirlash burchagiga magnit azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib rumb qabul qilinsa, ular orasidagi oriyentirlash burchagiga magnit azimut deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib geografik meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga magnit azimut deyiladi
+
+*Direksion burchak deb nimaga aytiladi?
++Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib  o’q meridian yoki unga parallel chiziq qabul qilinsa, ular orasidagi oriyentirlash burchagiga direksion burchak deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib  geografik meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga direksion burchak deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib  magnit meridian qabul qilinsa, ular orasidagi oriyentirlash burchagiga direksion burchak deyiladi
+=Joydagi biror chiziq yo’nalishini aniqlashda boshlang’ich yo’nalish qilib  rumb qabul qilinsa, ular orasidagi oriyentirlash burchagiga direksion burchak deyiladi
+
+
+*Rumb deb nimaga aytiladi?
++Rumb-boshlang’ich yo’nalishning shimoliy va janubiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 90° gacha o’lchanadi
+=Rumb-boshlang’ich yo’nalishning shimoliy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 180° gacha o’lchanadi
+=Rumb-boshlang’ich yo’nalishning  janubiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 270° gacha o’lchanad
+=Rumb-boshlang’ich yo’nalishning sharqiy va g’arbiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 360° gacha o’lchanadi
+
+*Globus deb nimaga aytiladi?
++Globus yer sharining sferik yuzadagi tasviri hisoblanadi
+=Globus yer sharining fazoviy yuzadagi tasviri hisoblanadi
+=Globus yer sharining astronomik yuzadagi tasviri hisoblanadi
+=Globus yer sharining tekis yuzadagi tasviri hisoblanadi
+
+*Globusda er yuzidagi masofalar qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Globusda er sharidagi burchaklar qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Globusda er sharidagi obyektlar maydoni qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Karta deb nimaga aytiladi?
++Karta - yer yuzining ellipsoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining tekis sirtdagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining geoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining ellipsoid sirtidagi vertikal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+
+*Karta deb nimaga aytiladi
++Karta - yer yuzining ellipsoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining tekis sirtdagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining geoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining ellipsoid sirtidagi vertikal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+
+*Plan deb nimaga aytiladi?
++ Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan qiyalik proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan hajmiy proyeksiya-sining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan vertikal proyeksiya-sining qog’ozdagi kichraytiril-gan tasviridir
+
+*Topografik kartalarning matematik elementlari keltirilgan variantni ko’rsating?
++Kartografik to’r, masshtab va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef, siyosiy-ma’muriy va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef, gidrografiya va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef va nomenklatura elementlari-dan iborat
+
+*Topografik kartalarning geografik elementlari keltirilgan variantni ko’rsating?
++ Relyefi, gidrografiyasi, o’simlik va tuproq ko’rsatkichlari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlardan iborat.
+=Relyefi, gidrografiyasi, o’simlik va tuproq ko’rsatkichlari va aholi yashaydigan punkt elementlaridan ibora
+=Relyefi, o’simlik va tuproq ko’rsatkichlari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlardan iborat.
+=Gidrogra-fiyasi, o’simlik va tuproq ko’rsatkich-lari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlar-dan iborat
+
+*Topografik kartalarda yuzalar qaysi usullar bilan aniqlanadi?
++Grafik, analitik, geometric va mexani
+=Grafik, analitik, matematik va mexanik
+=Grafik, analitik, fizik va mexani
+=Grafik, analitik, geografik va mexanik
+
+*Topografik kartalarda burchaklar qaysi asbob bilan aniqlanadi?
++Transportir
+=Teodolit
+=Nivelir
+=Paletka
+
+*Joylarda burchaklar qaysi asbob bilan aniqlanadi
++ Teodolit
+=Transportir
+=Nivelir
+=Paletka
+
+*Topografik kartalarda yuzalar mexanik usulda qaysi asbob bilan aniqlanadi?
++Planimetr
+=Teodolit
+=Transportir
+=Nivelir
+*Paletkalar yordamida yuza aniqlash qaysi usulga kiradi?
++Grafik usulg
+=Geodezik usulga
+=Analitik usulga
+=Mexanik usulga
+
+*Planimetr yordamida yuzani aniqlash qaysi usulga kiradi?
++Mexanik.
+=Analitik
+=Grafik.
+=Grafo-mexanik.
+
+*Topografik planlar masshtabini ko’rsating?
++1:500, 1:1000, 1:2000 va 1:5000
+=1:1000000 va undan kichik
+=1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=Barcha  masshtablar-da
+
+*Topografik kartalar masshtabini ko’rsating?
++1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=1:1000000 va undan kichik
+=Barcha  masshtablarda
+=1:500, 1:1000, 1:2000 va 1:5000
+
+*Geografik kartalar masshtabini ko’rsating?
++1:1000000 va undan kichi
+=1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=Barcha  masshtablarda
+=1:500, 1:1000, 1:2000 va 1:5000
+
+*Masshtab turlarini ayting?
++Sonli, so’zli, chiziqli va ko’ndalang masshtab
+=Yuzali, so’zli, chiziqli va ko’ndalang masshtab
+=Vertikal, so’zli, chiziqli va ko’ndalang masshtab
+=Gorizontal, so’zli, chiziqli va ko’ndalang masshtab
+
+*1:10000 masshtabini aniqligi qancha?
++ Aniqligi 1,00m.
+=Aniqligi 0,10m.
+=Aniqligi 0,01m
+=Aniqligi 10,0m.
+
+*1:25000 masshtabini aniqligi qancha
++Aniqligi 2,50m.
+=Aniqligi 0,25m.
+=Aniqligi 0,025m.
+=Aniqligi 25,0m.
+
+*1:50000 masshtabini aniqligi qancha?
++Aniqligi 5,00m.
+=Aniqligi 0,50m
+=Aniqligi 0,050m.
+=Aniqligi 50,0m.
+
+*1:100000 masshtabini aniqligi qancha?
++Aniqligi 10,00m.
+=Aniqligi 0,100m
+=Aniqligi 0,010m
+=Aniqligi 100,0m.
+
+*1:5000 masshtabli planlar planlarning qaysi turiga kiradi?
++Yirik masshtabli.
+=O’rta masshtabli.
+=Kichik masshtabli.
+=Yirik  va  o’rta mas-shtabli.
+
+*Masshtabi 1:5000 va undan yirik bulsa bu?
++Topografik plan.
+=Topografik karta.
+=Geografik karta.
+=Obzor topografik karta.
+
+*Masshtab nima?
++Masshtab – yer yuzidagi masofalar gorizontal proyeksiyalarining kichraytirilish darajasidir
+=Masshtab – yer yuzidagi masofalar bo’ylama proyeksiyalarining kichraytirilish darajasidi
+=Masshtab – yer yuzidagi masofalar vertikal proyeksiyalarining kichraytirilish darajasidir
+=Masshtab – yer yuzidagi masofalar qiya proyeksiyalarining kichraytirilish darajasidir
+
+*Sonli masshtab deb nimaga aytiladi?
++Agar masshtab raqamlar bilan kasr tarzida ifodalansa sonli masshtab deyiladi
+=Aniqlik katta talab etilganda sonli masshtabdan foydalaniladi
+=Agar masshtab so’zlar bilan ifodalansa sonli masshtab deyiladi
+=Agar masshtab grafik shaklda ifodalansa sonli masshtab deyiladi
+*So’zli masshtab deb nimaga aytiladi?
++Agar sonli masshtab so’zlar bilan ifodalansa so’zli masshtab deyiladi
+=Agar masshtab raqamlar bilan kasr tarzida ifodalansa so’zli masshtab deyiladi
+=Aniqlik katta talab etilganda so’zli masshtabdan foydalaniladi
+=Agar masshtab grafik shaklda ifodalansa so’zli masshtab deyiladi
+
+*Chiziqli masshtab deb nimaga aytiladi
++Agar masshtab raqamlar bilan kasr tarzida ifodalansa chiziqli masshtab deyiladi
+=Agar  masshtab so’zlar bilan ifodalansa chiziqli masshtab deyiladi
+=Aniqlik katta talab etilganda chiziqli masshtabdan foydalaniladi
+=Agar  masshtab sonlar bilan ifodalansa chiziqli masshtab deyiladi
+
+*Sonli mashtab birligini ayting?
++Sm
+=m
+=Km
+=Dm
+
+*Masshtab aniqligi deb nimaga aytiladi?
++Plandagi 0,1mm oraliqga joyida to’g’ri keladigan uzunlikga aytiladi.
+=Plandagi 0,01mm oraliqga joyida to’g’ri keladigan uzunlikga aytiladi
+=Plandagi 0,1sm oraliqga joyida to’g’ri keladigan uzunlikga aytiladi
+=Plandagi 1sm oraliqga joyida to’g’ri keladigan uzunlikga aytiladi.
+
+*Topografik shartli belgilar necha guruhga bo’linadi?
++Masshtabli (konturli), masshtabsiz va tushuntiruvchi shartli belgilar
+=Masshtabli (konturli), masshtabsiz va chiziqli shartli belgilar
+=Masshtabli (konturli), masshtabsiz va gorizontal shartli belgilar
+=Masshtabli (konturli), masshtabsiz shartli belgilar
+
+*Relyef deb nimaga aytiladi?
++Biror joydagi notekisliklar, ya’ni past-balandliklar yig’indisiga shu joyning relyefi deyiladi
+=Biror joydagi tekisliklar, ya’ni past-balandliklar yig’indisiga shu joyning relyefi deyiladi
+=Biror joydagi balandliklar, ya’ni past-balandliklar yig’indisiga shu joyning relyefi deyiladi
+=Biror joydagi pastliklar, ya’ni past-balandliklar yig’indisiga shu joyning relyefi deyiladi
+*Relyef necha turga bo’linadi?
++Qavariq va botiq
+=Chuqurlik va suvlik
+=Quruqlik va suvlik
+=Tog’lik va tepalik
+
+*Gorizontal deb nimaga aytilad?
++Balandligi bir xil b’lgan nuqtalarni tutashtiruvchi chiziqqa
+=Balandligi har xil b’lgan nuqtalarni tutashtiruvchi chiziqqa
+=Balandligi bir xil b’lgan tugynlarni tutashtiruvchi chiziqqa
+=Balandligi bir xil b’lgan maydonlarni tutashtiruvchi chiziqqa
+
+*Yer yuzi relyefining shakllari, ularning kelib chiqishi, rivojlanishi va tarqalishini  o’rganadigan fan nima deb aytiladi?
++Geomorfologiya
+=Geofizika
+=Geofizika
+=Astronomiya
+
+*Tog’  deb nimaga aytiladi
++Atrofdagi tekislikdan qad ko’targan balandlikdi
+=Atrofdagi do’nglik
+=Atrofdagi tepalik
+=Atrofdagi kenglik
+
+*Ikki yoki bir necha tog’ tizmasining bir-biriga tutashgan joylari nima deb aytiladi?
++Tog’ tuguni
+=Tog’ tizmasi
+=Tog’ cho’qqisi
+=Tog’ tepasi
+
+*Tog’ning eng baland qismi nima deb aytiladi?
++Tog’ tepasi
+=Tog’ tizmasi
+=Tog’ cho’qqisi
+=Tog’ tuguni
+
+
+*Tog’ning  nisbiy balandligi necha metrgat oshadi?
++500 metrgan
+=300 metrgan
+=400 metrgan
+=200 metrgan
+
+*Tepaning nisbiy balandligi necha metrgacha bo’ladi?
++200 metrgacha
+=300 metrgacha
+=400 metrgacha
+=500 metrgacha
+
+*Topografik kartalarda chiziq yo’nalishi qaysi asbob bilan aniqlanadi?
++Transportir
+=Chizg’ich
+=Po’lat lenta
+=Ruletka
+
+*Topografik kartalarda masofa qaysi asbob bilan aniqlanadi?
++Chizg’ich
+=Transportir
+=Po’lat lenta
+=Ruletka
+
+*Topografik kartalarda chiziq nishabi qaysi formula bilan aniqlanadi?
++Grafik, geometric, analitik va mexanik
+=Grafik, matematik, analitik va mexanik
+=Grafik, fizik, analitik va mexanik
+=Grafik, ximik, analitik va mexanik
+
+*Bevosita o’lchash deb nimaga aytiladi
++Bevosita o’lchashda o’lchov birligi hisoblanuvchi asbob o’lchanayotgan obyektga taqqoslanadi
+=Bevosita o’lchashda o’lchov birligi hisob-lanuvchi asbob o’lchanayotgan obyektga taqqoslanmaydi.
+=Bevosita o’lchashda o’lchov birligi hisoblanuvchi asbob boshqa o’l-chash natijalari-dan foydalanib o’lchanayotgan obyektga taqqoslanadi.
+=Bevosita o’lchashda o’lchov birligi hisob-lanuvchi asbob umuman ishlatilmayd
+
+*O’lchash xatolari turlarini ayting?
++Qo’pol, sistematik va tasodifiy xatolar
+=Qo’pol va tasodifiy xatolar
+=Qo’pol, sistematik va xususiy xatolar
+=Qo’pol, sistematik va ixtiyoriy xatolar
+
+*  ifoda orqali qanday xato aniqlanadi?
++Absolyut xato.
+=Qo’pol xato.
+=Sistematik xato.
+=Extimoliy xato.
+
+
+*O’lchash natijalari qanday baholanadi? 
++O’rtacha, o’rtacha kvadratik, chekli, nisbiy xatolar
+=O’rtacha, chekli, nisbiy xatolar
+=O’rtacha, o’rtacha kvadratik, nisbiy xatolar
+=O’rtacha, o’rtacha kvadratik, chekli xatolar
+
+*Davlat nivelir to’rlari deb nimaga aytiladi
++Berilgan balandlik asosidir
+=Berilgan koordinata asosidir
+=Berilgan kenglik asosidir
+=Berilgan uzoqlik asosidir
+
+*Geodezik to’rlar joyida qaysi usullar bilan quriladi?
++Triangulyasiya, trilaterasiya va poligonometriya
+=Trilaterasiya, planimetriya va poligonometriya
+=Triangulya-siya, trilaterasiya, poligonometriya va planimetriya
+= Poligonometriya va planimetriya
+
+*Plan olishning to’liq variantini ko’rsating?
++Biror joyning kartasi, plani va profilini tuzish uchun baja-riladigan ishlar yig’indisi plan olish deyiladi
+=Biror joyning plani va profilini tuzish uchun bajarila-digan ishlar yig’indisi plan olish deyiladi
+=Biror joyning kartasi va planini tuzish uchun bajarila-digan ishlar yig’indisi plan olish deyiladi
+=Biror joyning  kartasi va profilini tuzish uchun bajariladigan ishlar yig’indisi plan olish deyiladi
+
+*Konturli plan olish deb nimaga aytiladi?
++Planda joydagi tafsilotlar konturi tasvirlanadigan bo’lsa, bunga konturli plan olish deyiladi
+=Planda joydagi tafsilotlar konturi va relyefi tasvirlanadigan bo’lsa, bunga konturli plan olish deyiladi
+=Planda joydagi tafsilotlar balandligi tasvirlanadigan bo’lsa, bunga konturli plan olish deyiladi
+=Planda joydagi tafsilotlar profili tasvirlanadigan bo’lsa, bunga konturli plan olish deyiladi
+
+*Rekognossirovka nima?
++Joyni bevosita sinchiklab ko’rikdan o’tkazish
+=Joyni planga tushirish
+=Joyni o’lchash
+=Joyni 1:25000 masshtabdagi planini tuzish
+
+*Joyda gorizontal va vertikal burchaklar qaysi asbob yordamida o’lchanadi?
++Teodolit
+=Nivelir
+=Dalnomer
+=Transportir
+
+*Teodolitlar necha guruxga bo’linadi?
++Yuqori aniq, aniq va texnik
+=Yuqori aniq  va texnik
+=Aniq  va texnik
+=Texnik, yuzlik va o’nlik
+
+
+
+*Yuqori aniqlikdagi teodolit  bilan gorizontal  burchaklarni o’lchashdagi  o’rta kvadratik xatolik 
+Teodolitning o’rnatish qismlarini ayting?
++Shtativ, adilak, shovun va taglik
+=Shovun, taglik, vernyer va qarash trubasi
+=Limb, alidada, vernyer va qarash trubasi
+=Shtativ, adilak, limb va alidada
+
+*Shovunning vazifasi nimadan iborat?
++Asbobni nuqtaga markazlashtirili-shini ta’minlaydi
+=Limbni nuqtaga markazlashtirili-shini ta’minlaydi
+=Adilakni nuqtaga markazlash-tirilishini ta’minlaydi
+=Qarash trubasini nuqtaga markazlashtirilishini ta’minlaydi
+
+*Elevatsion vintning vazifasi nimadan iborat
++Ko’rish trubasining maxkamlash.
+=Predmet (buyum) ni  fokusga keltirish.
+=Ko’rish trubasining reykaga aniq qaratish.
+=Adilak pufakchasi uchlarining tasvirini birlashtirish
+
+*Teodolitning ishchi qismlarini ayting?
++Limb, alidada, vernyer va qarash trubasi
+=Shtativ, adilak, limb va alidade
+=Shtativ, adilak, shovun va taglik
+=Shovun, taglik, vernyer va qarash trubasi
+
+*Teodolit limbi nima?
++Gradus qiymatlari keltirilgan doira
+=Masofa qiymatlari keltirilgan doira
+=Uzunlik qiymatlari keltirilgan doira
+=Yuza qiymatlari keltirilgan doira
+
+*Teodolit alidadasining vazifasi nimadan iborat?
++Limbdan aniq sanoq olisni ta’minlaydi
+=Teodolitdan aniq sanoq olisni ta’minlaydi
+=Shovundan aniq sanoq olisni ta’minlaydi
+=Nivelirdan aniq sanoq olisni ta’minlaydi
+
+*Nivelirlash necha sinfdan iborat?
++I ,II, III va IV  sinfdan
+=I ,II sinfdan
+=I, II, III sinfdan
+=I sinfdan
+
+*N-3 niveliri nechanchi sinf nivelirlashda qo’llaniladi?
++III va IV  sinfda
+=I sinfda
+=II sinfda
+=IV  sinfda
+
+*N-0.5 niveliri nechanchi sinf nivelirlashda qo’llaniladi?
++I sinfda
+=II sinfda
+=III sinfda
+=IV  sinfda
+
+*N-10 niveliri nechanchi sinf nivelirlashda qo’llaniladi?
++IV  sinfda
+=II sinfda
+=III sinfda
+=I sinfda
+
+*N-3K niveliri qanday nivelir deb ataladi?
++Kompensatorli
+=Kombinasiyali
+=Koordinatali
+=Qiyalikli
+
+*Nivelirlash usullarini to’liq variantini ayting?
++Geometrik, barometrik, gidrostatik, trigonometrik, mexanik, radio-nivelirlash va stereofotogram-metrik
+=Geometrik, barometrik, trigonometrik, mexanik, radio-nivelirlash va stereofotogram-metrik
+=Geometrik, gidrostatik, trigonometrik, mexanik, radio-nivelirlash va stereofotogram-metrik
+=Geometrik, barometrik, gidrostatik, mexanik, radio-nivelirlash va stereofoto-grammetrik
+
+*Nivelir bilan ishlash tartibi qanday?
++Tekshirish, ish xolatga keltirish, sanoq olish
+=Sanoq olish, ish xolatga keltirish, tekshirish
+=Tekshirish, sanoq olish, ish xolatga keltirish
+=Ish xolatga keltirish, kuzatish, (sanoq olish) tekshirish
+
+*Nivelirlarning asosiy vazifasi?
++Nuqtalar orasidagi nisbiy balandliklarni aniqlash
+=Yer yuzidagi nuqtalarning balandlik-larini aniqlash
+=Berilgan nishabliklar bo’yicha chiziqli joyda belgilash
+=Chiziq uzunligini aniqlash
+
+*Geometrik nivelirlash qaysi asbob yordamida bajariladi?
++Nivelir
+=Gidrostatik nivelir
+=Barometr – aneroid
+=Mexanik nivelir
+
+*Barometrik nivelirlash qaysi asbob yordamida bajariladi?
++Barometr-aneroid yordamida
+=Taxeometr yordamida
+=Teodolit yordamida
+=Nivelir yordamida
+
+*Barometrik nivelirlash qaysi hollarda qo’llaniladi? 
++Joy keskin past balandliklardan iborat bo’ls
+=Joy suvliklardan  iborat bo’lsa
+=Joy tekisliklardan iborat bo’lsa
+=Har qanday joy sharoitida
+
+*Atmosfera bosimining birligini ko’rsating?
++Pa
+=kv.m
+=kub.m
+=Mm
+
+*Gidrostatik nivelirlash qaysi asbob yordamida bajariladi?
++Suv yordamida
+=Barometr-aneroid yordamid
+=Teodolit yordamida
+=Taxeometr yordamida
+
+*Mexanik nivelirlash qaysi asbob yordamida bajariladi?
++Maxsus avtomat nivelir yordamida
+=Barometr-aneroid yordamida
+=Teodolit yordamida
+=Nivelir yordamida
+
+*Radionivelirlash qaysi asbob yordamida bajariladi?
++Radiovisotomer yordamida
+=Taxeometr yordamida.
+=Teodolit yordamida
+
+*Nivelir yordamida
+=Stereofotogrammetrik nivelirlash qaysi asbob yordamida bajariladi?
++Joyning samolyotdan olingan suratlarini qayta ishlash yordamida
+=Barometr-aneroid yordamida
+=Taxeometr yordamida
+=Nivelir yordamida
+
+*Geometrik nivelirlash usullarini ayting?
++Oldinga va o’rtadan  nivelirlash
+=Yondan va tepadan nivelirlash
+=O’ngdan va chapdan nivelirlash
+=To’g’riga va teskari nivelirlash
+
+*Nivelir qarash trubasining vazifasini ayting
++Nishonni aniq mo’ljalga olib, sanoq olish uchun
+=Sanoq olish uchun
+=Peykani ko’rish uchun
+=Nishonni aniq mo’ljalga olish uchun
+
+*Doiraviy adilakning vazifasini ayting?
++Asbobni gorizontal holatga keltirish
+=Asbobni vertikal holatga keltirish
+=Asbobni qiya holatga keltirish
+=Asbobni kundalang holatga keltirish
+
+*Silindrik adilakning vazifasini ayting?
++Asbob qarash trubasini gorizontal holatga keltirish
+=Asbob qarash trubasini vertikal holatga keltirish
+=Asbob qarash trubasini qiya holatga keltirish
+=Asbob qarash trubasini kundalang holatga keltirish
+
+*Shtativning vazifasini ayting
++Asbobni ustvor o’rnatilishini ta’minlaydi
+=Asbobni vertikal holatga keltirish
+=Asbobni qiya holatga keltirish
+=Asbobni kundalang holatga keltirish
+
+*Reykaning qora va qizil tomonlaridan sanoq olish nima maqsadda bajariladi?
++Olingan sanoqlarni to’g’riligini tekshirish uchun
+=Tomonlarni bir-biridan farqlash uchun
+=Qizil tomon nivelir uchun
+=Qora tomon reyka uchun
+
+*Geodeziya fani nimani o‘rganadi? 
+= Yerning ichki tuzilishini
++ Yer yuzasini o‘lchash va tasvirlashni
+= Atmosferani
+= O‘simliklarni
+
+*Geodeziya so‘zining ma’nosi? 
+= Yer bo‘lish
++ Yer o‘lchash
+= Yer qazish
+= Yer xaritasi
+
+*Yer shakliga eng yaqin model qaysi? 
+= Sfera
+= Ellipsoid
++ Geoid
+= Silindr
+
+*Yerning ekvatorial radiusi taxminan nechaga teng? 
+= 6000 km
++ 6378 km
+= 6400 km
+= 6357 km
+
+*Geoid nima? 
+= Matematik sirt
++ Dengiz sathi bilan mos keluvchi sirt
+= Ellipsoid sirt
+= Tekislik
+
+*Yerning qutbiy radiusi qancha? 
+=6378 km
++ 6357 km
+= 6400 km
+= 6300 km
+
+
+
+*Geodeziyada asosiy o‘lchashlar? 
+= Harorat va bosim
++ Masofa, burchak, balandlik
+= Vaqt
+= Og‘irlik
+
+*Yer ellipsoidi nima uchun qo‘llaniladi? 
++Hisob-kitoblarni soddalashtirish uchun
+= Relyefni chizish uchun
+= Iqlimni aniqlash uchun
+= Tuproqni baholash uchun
+
+*Geodeziya fanining asosiy vazifasi? 
+=Xarita chizish
++ Yer yuzasini aniqlik bilan o‘lchash
+= Qurilish
+= Arxeologiya
+
+*Geodeziya qaysi fanlar bilan bog‘liq? 
+= Fizika
+= Matematika
+= Astronomiya
++ Barchasi
+
+*Yerning siqilish koeffitsienti nimani bildiradi? 
++ Radius farqini
+= Yerning zichligini
+= Gravitatsiyani
+= Haroratni
+
+*Yer sirtining asosiy qismi qaysi? 
+= Quruqlik
++ Suv
+= Muzlik
+= Cho‘l
+
+Geodezik ishlar qayerda olib boriladi? 
+= Faqat laboratoriyada
+= Faqat joylarda
++ Joylarda va kameral sharoitda
+= Faqat kosmosda
+
+*Geodeziya nechta asosiy bo‘limga bo‘linadi? 
+= 2
+= 3
++ 4
+= 5
+
+*Yuqori geodeziya nimani o‘rganadi? 
+= Kichik hududlar
++ Butun Yer yuzasi
+= Qurilish maydonlari
+= Relef
+
+*Topografiya nimani o‘rganadi? 
+= Yer ichki tuzilishini
++ Yer yuzasini plan va kartalarda tasvirlashni
+= Iqlimni
+= Suv resurslarini
+
+*Amaliy geodeziya qaysi sohada keng qo‘llaniladi? 
++ Qurilishda
+= Tibbiyotda
+= Biologiyada
+= Kimyoda
+
+Yerning aylanishi nimaga sabab bo‘ladi?
++ Kecha-kunduz almashishiga
+= Fasllarga
+= Zilzilaga
+= Iqlimga
+
+*Yer o‘qi qayerdan o‘tadi? 
+= Ekvator
++ Qutblar
+= Meridian
+= Tropik
+
+*Geodezik o‘lchashlar aniqligi nimaga bog‘liq? 
+= Asbobga
+= Usulga
+= Kuzatuvchiga
++ Barchasiga
+
+*Geografik koordinatalar nimadan iborat? 
+= X va Y
+= Balandlik va masofa
++ Kenglik va uzunlik
+= Azimut va rumb
+
+*Geodezik koordinatalar qaysi sirtga nisbatan olinadi? 
+= Tekislik
+= Geoid
++ Ellipsoid
+= Sfera
+
+*Haqiqiy meridian nima? 
+=Magnit yo‘nalish
++ Geografik shimol yo‘nalishi
+= Sharq
+= G‘arb
+
+
+
+*Magnit azimut qaysi asbob bilan aniqlanadi? 
+= Teodolit
+= Nivelir
++ Kompas
+= Ruletka
+
+*Direksion burchak qaysi yo‘nalishdan o‘lchanadi? 
+= Janubdan
+= Sharqdan
+= G‘arbdan
++ Shimoldan
+
+*Rumb nechta kvadrantga bo‘linadi? 
+= 2
+= 3
++ 4
+= 6
+
+*Magnit og‘ish nima? 
+=Meridianlar farqi
++ Haqiqiy va magnit meridian orasidagi burchak
+= Azimut
+= Rumb
+
+*Fazoviy koordinatalar nechta o‘qdan iborat? 
+= 2
++ 3
+= 4
+= 5
+
+*Tekislik koordinata sistemasida asosiy o‘qlar? 
+= X va Z
+= Y va Z
++ X va Y
+= R va φ
+
+*Absolyut balandlik nimaga nisbatan olinadi? 
+= Yer markaziga
++ O‘rtacha dengiz sathiga
+= Nuqtaga
+= Ellipsoidga
+
+*Geodeziya fani nimani o‘rganadi?
+= Yerning ichki tuzilishini
++ Yer yuzasini o‘lchash va tasvirlashni
+= Atmosferani
+= O‘simliklarni
+
+*Yerning shakliga eng yaqin model qaysi?
+= Sfera
+= Ellipsoid
++ Geoid
+= Silindr
+
+*Yerning ekvatorial radiusi taxminan nechaga teng?
+= 6000 km
++ 6378 km
+= 6400 km
+= 6357 km
+
+*Geodeziyada o‘lchash uchun asosiy birlik nima?
+= Kilogramm
+= Sekund
++ Metr
+= Litr
+
+*Yerning qutbiy radiusi taxminan nechaga teng?
+= 6378 km
++ 6357 km
+= 6400 km
+= 6300 km
+
+Geodezik proyeksiyalar nimani ifodalaydi?
++ Yer sirtini tekislikka o‘tkazish usullarini
+= Yerning ichki qatlamini
+= Atmosfera haroratini
+= Tuproq tarkibini
+
+*Koordinata sistemasining asosiy vazifasi nima?
++ Nuqtalarni joylashishini aniqlash
+= Suv haroratini o‘lchash
+= Ob-havoni bashorat qilish
+= Tuproq namligini o‘lchash
+
+*Fazoviy koordinatalar nechta o‘qdan iborat?
+= 1
+= 2
++ 3
+= 4
+
+*Magnit azimut nima?
+= Haqiqiy shimolga qaragan burchak
++ Magnit shimolga qaragan burchak
+= Oqim yo‘nalishi
+= Quyoshning pozitsiyasi
+
+*Direksion burchak qanday o‘lchanadi?
++ Shimoldan o‘qish orqali
+= Sharqdan o‘qish orqali
+= Janubdan o‘qish orqali
+= G‘arbdan o‘qish orqali
+
+*Rumb nima?
++ Yo‘nalish burchagining bir turi
+= Balandlik o‘lchovi
+= Masofa o‘lchovi
+= Masshtab turi
+
+*Masshtab nima?
++ Xarita va yer orasidagi nisbat
+= O‘lchov asbobi
+= Relyef turi
+= Koordinata turi
+
+*Topografik karta nima?
+= Suv xaritasi
++ Yer sirtining planli tasviri
+= Tuproq tahlili
+= Iqlim xaritasi
+
+*Maydon yuzasini aniqlashda qaysi usullar ishlatiladi?
++ Analitik va grafik
+= Faqat grafik
+= Faqat analitik
+= Statistika
+
+*Geodezik o‘lchashlarda xatoliklarni kamaytirish usuli?
+= O‘lchashlarni bir martada bajarish
++ O‘lchashlarni ko‘paytirish va o‘rtacha olish
+= Asboblarni noto‘g‘ri sozlash
+= Masofani kamaytirish
+
+Teodolit nima?
++ Burchak o‘lchash asbobi
+= Masofa o‘lchash asbobi
+= Balans o‘lchash asbobi
+= Suv o‘lchash asbobi
+
+*Dalnomer nima uchun ishlatiladi?
+= Burchak o‘lchashda
++ Masofani o‘lchashda
+= Balans o‘lchashda
+= Masshtabni aniqlashda
+
+*Nivelirlash nima?
++ Balandliklarni o‘lchash
+= Masofalarni o‘lchash
+= Burchaklarni o‘lchash
+= Koordinatalarni aniqlash
+
+*Magnit strelkasi og‘ishi nima?
+= Asbobdagi xato
++ Haqiqiy va magnit shimol orasidagi burchak
+= Xarita masshtabi
+= Koordinata o‘qi
+
+*Teodolitni tekshirish va sozlash nima uchun zarur?
+= Asbobni tayyorlash uchun
++ Aniqlikni oshirish uchun
+= Masofani kamaytirish uchun
+= Xarita chizish uchun
+
+*Geografik koordinatalar nimadan iborat?
++ Kenglik va uzunlik
+= X va Y
+= Balandlik va masshtab
+= Azimut va rumb
+
+*Geodezik koordinatalar qaysi sirtga nisbatan olinadi?
+= Tekislik
+= Geoid
++ Ellipsoid
+= Sfera
+
+*Haqiqiy meridian nima?
+= Magnit yo‘nalish
++ Geografik shimol yo‘nalishi
+=C) Sharq
+= G‘arb
+
+*Magnit azimutni qaysi asbob bilan o‘lchanadi?
+=Teodolit
+=Nivelir
++ Kompas
+= Ruletka
+
+*Direksion burchak qaysi nuqtadan o‘lchanadi?
+= Janubd
+= Sharqdan
++ Shimoldan
+= G‘arbdan
+
+*Rumb nechta kvadrantga bo‘linadi?
+= 2
+= 3
++ 4
+= 6
+
+*Magnit og‘ish nima?
+= Meridianlar farqi
++ Haqiqiy va magnit meridian orasidagi burchak
+= Azimut
+= Rumb
+
+*Fazoviy koordinatalar nechta o‘qdan iborat?
+= 1
+= 2
++ 3
+= 4
+
+*Tekislik koordinata sistemasida asosiy o‘qlar?
+= X va Z
+= Y va Z
++ X va Y
+= R va φ
+
+*Absolyut balandlik nimaga nisbatan olinadi?
+= Yer markaziga
++ O‘rtacha dengiz sathiga
+= Nuqtaga
+= Ellipsoidga
+
+*Geodezik proyeksiya nima?
++ Yer sirtini tekislikka matematik o‘tkazish
+= Yer ichki tuzilishi
+= Atmosfera harorati
+= Tuproq tarkibi
+
+*Silindrik proyeksiya qaysi hududda qulay?
+= O‘rta kengliklar
++ Ekvator atrofida
+= Qutblar atrofida
+= Tropiklar
+
+*Konus proyeksiyasi qayerda qo‘llanadi?
+= Tropiklarda
++ O‘rta kengliklarda
+= Ekvator atrofida
+=Qutblarda
+
+*Masshtabning aniqligi nimaga bog‘liq?
+= Asbobga
+= Masofaga
+= O‘lchov usuliga
++ Barchasiga
+
+*Plan nima?
++ Yer sirtining kichik hududining chizmasi
+= Butun Yer yuzasi xaritasi
+= Atmosfera modeli
+= Suv resurslari xaritasi
+
+*Karta va planlarning nomenklaturasi nimani bildiradi?
+= Nomi va tavsifi
++ Chizma elementlari va belgilar tizimi
+= Faqat nomi
+= Faqat o‘lchovlar
+
+*Joy relefi qanday tasvirlanadi?
+= Faqat konturlar bilan
++ Tekislikda chiziqlar va balandliklar bilan
+= Faqat balandliklar bilan
+= Faqat rasmda
+
+*Topografik karta va planlar bo‘yicha yechiladigan masalalar qaysilar?
+= Masofa o‘lchash
+= Yo‘nalish aniqlash
+= Maydon aniqlash
++ Barchasi
+
+*Maydon yuzalarini aniqlash usullaridan biri?
+= Mexanik usul
+= Grafik usul
+= Analitik usul
++ Barchasi
+
+*Maydon yuzasini planimetr yordamida qanday aniqlanadi?
++ O‘lchovchi asbob yordamida yuzani chizma ustida o‘lchash
+= Matematik hisoblash orqali
+= Gorizontallar bo‘yicha
+= Masshtabda kamaytirish orqali
+
+*Geodezik o‘lchashlar aniqligi nimaga bog‘liq?
++ Asboblar sifati va o‘lchash usuli
+= Faqat ob-havo
+= O‘lchovchi kishining yoshi
+= Faqat masofa
+
+*O‘lchash xatoliklari nima?
+= To‘g‘ri natijalar
++ O‘lchashda yuzaga keladigan kamchiliklar
+= Masshtablar
+= Balanslar
+
+*Gorizontal burchakni o‘lchashda qaysi asbob ishlatiladi?
+= Nivelir
++ Teodolit
+= Dalnomer
+= Kompas
+
+*Teodolitning asosiy qismlari qaysilar?
++ Optik asbob, gorizontal aylana, vertikal aylana
+= Balans, ko‘zgular, raqamlar
+= Kompas, dalnomer, o‘lchovchi asbob
+= Kamera, lazer, kompas
+
+*Elektron geodezik asboblar qanday ishlaydi?
+= Optik ko‘rish orqali
++ Elektr signal orqali o‘lchashlarni amalga oshiradi
+= Mexanik tarzda
+= Kompas yordamida
+
+*Lazerli geodezik asboblar nima uchun ishlatiladi?
+= Burchak o‘lchash uchun
++ Masofani aniq o‘lchash uchun
+= Balans o‘lchash uchun
+= Relyefni chizish uchun
+
+*Burchak o‘lchash usullaridan qaysi biri ko‘proq ishlatiladi?
+= To‘g‘ri burchak o‘lchash
+= Gorizontal burchak o‘lchash
+= Vertikal burchak o‘lchash
++ Barcha burchak o‘lchash usullari
+
+*Teodolitni sozlash nima uchun kerak?
+= Asbobni ta’mirlash uchun
++ Aniqlikni oshirish uchun
+= Asbobni o‘rnatish uchun
+= Xarita chizish uchun
+
+*Chiziq uzunligini o‘lchashda qaysi asboblar ishlatiladi?
++ Ruletka, dalnomer
+= Teodolit
+= Nivelir
+= Kompas
+
+*Dalnomer yordamida chiziq uzunligini qanday o‘lchash mumkin?
++ Optik o‘lchash orqali
+= Elektr signal yordamida
+= Mexanik o‘lchash orqali
+= Faqat hisoblash orqali
+
+*Geodezik tayanch shaxobchalari nima?
++ O‘lchash punktlari
+= Asboblar
+= Xaritalar
+= Masshtablar
+
+*Nuqtalar nisbiy balandligini aniqlashda nima o‘lchanadi?
++ Nuqtaning boshqa nuqtaga nisbatan balandligi
+= Yerning umumiy balandligi
+= Masshtab o‘lchovi
+= Rumb burchagi
+
+*Absolyut balandlik nima?
++ Nuqtaning dengiz sathidan balandligi
+= Yer markazidan masofa
+= Nuqtaning geografik joylashuvi
+= Xarita balandligi
+
+*Masshtablar bo‘yicha masalalar nimani talab qiladi?
++ Masshtabni to‘g‘ri tushunishni
+= Burchaklarni hisoblashni
+= Relyefni o‘lchashni
+= Faqat masofani o‘lchashni
+
+*Nuqtaning geografik koordinatalari nimadan iborat?
++ Kenglik va uzunlik
+= X va Y
+= Balandlik va masofa
+= Rumb va azimut
+
+*Geodezik koordinatalar va geografik koordinatalar o‘rtasidagi farq nima?
+= Bir xil
++ Geodezik koordinatalar ellipsoiddan olingan, geografik esa geoidga nisbatan
+= Geografik koordinatalar texnik o‘lchovlar uchun ishlatiladi
+= Farqi yo‘q
+
+*Joylarda chiziqlarni orientirlash nima?
+= Nuqtalarni belgilash
++ Yo‘nalishlarni aniqlash
+= Masshtabni o‘zgartirish
+= Xarita chizish
+
+*Haqiqiy azimut va magnit azimut orasidagi bog‘liqlik qanday ifodalanadi?
+= Ular bir xil
++ Haqiqiy azimut magnit azimutdan magnit og‘ish bilan farq qiladi
+= Magnit azimut doimo kattaroq
+= Farq yo‘q
+
+*Teskari geodezik masala nima?
+= Nuqtalar orasidagi masofani va yo‘nalishni topish
++ Nuqtalarning koordinatalarini topish
+= Masshtabni o‘lchash
+= Balansni aniqlash
+
+*Direksion burchak va poligonning ichki burchaklari orasidagi bog‘liqlik nimani anglatadi?
++ Poligon yopilishi uchun
+= Balansni oshirish uchun
+= Xarita chizish uchun
+= O‘lchov asboblari uchun
+
+*Masshtabni aniqlashda qaysi birlik ishlatiladi?
+= Metr va kilometr
++ Santimetr va metr
+= Faqat metr
+= Faqat kilometr
+
+*Kichik masshtabdagi xaritalar qaysi xususiyatga ega?
++ Katta maydonni qamrab oladi
+= Kichik maydonni qamrab oladi
+= Detallari ko‘p
+= Faqat balandlikni ko‘rsatadi
+
+*Plan va karta o‘rtasidagi asosiy farq nima?
++ Plan kichik hududni, karta katta hududni ko‘rsatadi
+= Plan katta hududni, karta kichik hududni ko‘rsatadi
+= Hech qanday farq yo‘q
+= Plan faqat balandlikni ko‘rsatadi
+
+*Profil nima?
++ Yer yuzasining vertikal kesimi
+= Xaritaning to‘liq ko‘rinishi
+= Masshtab o‘lchovi
+= Balans o‘lchovi
+
+*Joy relefi qanday elementlardan iborat?
++ Gorizontallar, cho‘qqilar, vodiylar
+= Faqat balandliklar
+= Faqat gorizontallar
+= Suv oqimlari
+
+*Topografik karta va planlar qanday ma’lumot beradi?
++ Relyef, inshootlar, yo‘llar
+= Faqat yo‘llar
+= Faqat suvlardagi ma’lumotlar
+= Faqat balandliklar
+
+*Maydon yuzasini aniqlashda analitik usul nima?
++ Matematik formulalar orqali hisoblash
+= Chizma orqali hisoblash
+= Asbob yordamida o‘lchash
+= Tasodifiy o‘lchash
+
+*Maydon yuzasini aniqlashda grafik usul qanday amalga oshiriladi?
++ Xarita yoki plandagi maydonni hisoblash
+= Matematik hisoblash
+= Elektron asboblar yordamida
+= O‘lchovchi tomonidan hisoblash
+
+*Mexanik usulda maydon yuzasini aniqlash qanday bo‘ladi?
++A) Maxsus o‘lchov asboblari yordamida
+= Xarita yordamida
+= Formulalar orqali
+= Tasodifiy o‘lchash
+
+*Planimetr nima uchun ishlatiladi?
++ Maydonni aniqlash uchun
+= Masofani o‘lchash uchun
+= Burchak o‘lchash uchun
+= Balandlikni aniqlash uchun
+
+*Geodezik o‘lchashlarda aniqlik nima?
++ O‘lchov natijasining haqiqiy qiymatga qanchalik yaqinligi
+= O‘lchovning tezligi
+= Asbobning og‘irligi
+= Xarita hajmi
+
+*O‘lchash xatoliklari qanday turlarga bo‘linadi?
++ Sistematik va tasodifiy
+= Faqat sistematik
+= Faqat tasodifiy
+= Umuman bo‘lmaydi
+
+*Gorizontal burchak o‘lchashda qanday prinsip amal qiladi?
++ Ikkita yo‘nalish orasidagi burchakni aniqlash
+= Masofani o‘lchash
+= Balandlikni aniqlash
+= Xarita chizish
+
+*Teodolitni tekshirishda nimaga e’tibor beriladi?
++Asbobning joylashuvi va o‘lchash aniqligi
+= Faqat ko‘zgular
+= Faqat optik qism
+= Faqat lazer qismi
+
+*Elektron geodezik asboblarning afzalligi nima?
++ O‘lchashlarni tez va aniqlik bilan bajarish
+= Faqat ko‘rish uchun
+= Faqat masofa o‘lchash uchun
+= Faqat burchak o‘lchash uchun
+
+*Burchak o‘lchash usullari qaysilar?
++ To‘g‘ri, teskari, yopiq poligon usullari
+= Faqat to‘g‘ri
+= Faqat teskari
+= Faqat yopiq poligon
+
+*Dalnomer yordamida chiziq uzunligini qanday o‘lchash mumkin?
++ Optik usulda
+= Mexanik usulda
+= Elektron signal orqali
+= Tasodifiy
+
+*Geodezik tayanch shaxobchalari nimani anglatadi?
++ O‘lchash punktlari
+= Xarita elementlari
+= Asboblar
+= Masshtab belgilar
+
+*Nuqtalarning nisbiy balandligini qanday aniqlash mumkin?
++ Nivelirlash yordamida
+= Teodolit yordamida
+= Dalnomer yordamida
+= Kompas yordamida
+
+*Absolyut balandlik nima?
++ Nuqtaning dengiz sathidan balandligi
+= Yer markazidan masofa
+= Rumb qiymati
+= Masshtab qiymati
+
+*Nuqtaning geografik koordinatalari qaysi birlikda ifodalanadi?
+= Metrlarda
++ Graduslarda
+= Kilometrlarda
+=Litrda
+
+*Geodezik koordinatalar qaysi sistema asosida olinadi?
++ Ellipsoidal sistema
+= Sferik sistema
+= Tekislik sistema
+= Cylindrik sistema
+
+*Orientirlash nima?
+= Nuqtalarning xaritadagi joylashuvi
++ Yo‘nalishlarni aniqlash jarayoni
+= Balandlikni o‘lchash
+= Xarita chizish
+
+*Magnit azimut qaysi yo‘nalishni bildiradi?
+= Haqiqiy shimol
++ Magnit shimol
+= Janub
+= G‘arb
+
+*Haqiqiy va magnit azimutlar orasidagi farq nimada?
+= O‘lchov usulida
++ Magnit og‘ishda
+= Masshtabda
+= Balandlikda
+
+*Poligonning yopilishi nimani bildiradi?
++ Yo‘nalishlarning to‘g‘ri bog‘langanligi
+= Balansning noto‘g‘ri ekanligi
+= Asbob xatosi
+= Xarita chizish
+
+*To‘g‘ri geodezik masala nima?
++ Nuqtalar orasidagi masofani va yo‘nalishni hisoblash
+= Nuqtalarning koordinatalarini topish
+= Masshtabni o‘lchash
+= Balansni aniqlash
+
+*Teskari geodezik masala nima?
++ Nuqtalarning koordinatalarini topish
+= Yo‘nalishlarni aniqlash
+= Balansni oshirish
+= Xarita chizish
+
+*Masshtablar bo‘yicha masalani yechishda asosiy tushuncha nima?
++ Masshtabning aniqligi
+=Xarita o‘lchami
+= Burchak o‘lchash
+= Balandlik o‘lchash
+
+*Koordinata to‘rini tuzishda asosiy maqsad nima?
++ Nuqtalarni aniq joylashtirish
+= Xarita chizish
+= Balansni hisoblash
+= Burchaklarni o‘lchash
+
+*Nuqtalarni tushirish nima?
++ Koordinatalar bo‘yicha joyga joylashtirish
+= Xarita chizish
+= Balansni oshirish
+= O‘lchov asboblarini sozlash
+
+*Tavsilotlarni tushirish nima?
++ Xarita yoki plan bo‘yicha batafsil elementlarni chizish
+= O‘lchashni boshlash
+= Burchak o‘lchash
+= Masshtabni oshirish
+
+*Yo‘nalishlarni aniqlashda qaysi burchak ishlatiladi?
++ Direksion burchak
+= Balandlik burchagi
+= Masshtab burchagi
+= Kontur burchagi
+
+*Magnit strelkasi og‘ishi nimani anglatadi?
++ Haqiqiy va magnit shimol orasidagi burchak farqi
+= Xarita o‘lchami
+= O‘lchov asbobining xatosi
+= Burchak o‘lchash usuli
+
+*Yopiq poligon nima?
++ Boshlang‘ich va oxirgi nuqtalari bir joyda bo‘lgan poligon
+= Ochiq poligon
+= Burchak o‘lchash usuli
+=Masshtab turi
+
+*Loyiha planini tuzish nima?
++ O‘lchash natijalarini rasmiylashtirish
+= Xarita chizish
+= Balansni oshirish
+= Masshtabni aniqlash
+
+*Teodolit yo‘li materiallarini qayta ishlash nima?
++ O‘lchash natijalarini hisoblash va tahlil qilish
+= Asbobni sozlash
+= Xarita chizish
+= Masshtabni aniqlash
+
+*Taxeometrik syomka nima?
++ Asosiy geodezik syomka turi
+= Xarita chizish
+= Balansni hisoblash
+= Masshtabni o‘lchash
+
+*Texnik nivelirlash nima?
++ Balandliklarni aniqlashning texnik usuli
+= Masshtabni o‘lchash
+= Xarita chizish
+= O‘lchov asboblarini sozlash
+
+*III klass nivelirlashda aniqlik darajasi qanday bo‘ladi?
+= Yuqori
++ O‘rtacha
+= Past
+= Juda past
+
+*IV klass nivelirlash qaysi maqsadlarda qo‘llaniladi?
++ Qurilish loyihalari uchun
+= Kichik maydonlar uchun
+= Dala tadqiqotlari uchun
+= Xaritachilik uchun
+
+*Nivelirlashda ishlatiladigan asosiy asbob nima?
++ Nivelir
+= Teodolit
+= Dalnomer
+= Kompas
+
+*Nivelirlash natijalari bo‘yicha trassa plani nima?
++ Yo‘l va balandlik o‘zgarishini ko‘rsatadigan chizma
+= Xarita
+= Masshtab
+= Balans diagrammasi
+
+*Kvadratlarga bo‘lib nivelirlash nima?
++ Maydonni kichik hududlarga bo‘lib o‘lchash
+= Xarita chizish
+= Balansni oshirish
+= O‘lchovlarni qayta ishlash
+
+*Taxeometrik syomka jurnalida qanday ma’lumotlar yoziladi?
++ Punktlar koordinatalari va balandliklari
+= Xarita nomi
+= Asbobning turi
+= O‘lchovchi shaxsning ismi
+
+*Taxeometrik syomka uchastkasi plani qanday tuziladi?
++ Koordinata to‘rini tuzish, punktlarni ko‘chirish, relefni chizish
+= Xarita chizish
+= Masshtabni aniqlash
+=Balansni hisoblash
+
+*To‘g‘ri geodezik masalani yechishda qaysi ma’lumotlar kerak bo‘ladi?
++ Nuqtalar orasidagi masofa va direksion burchaklar
+= Xarita
+= Masshtab
+= Balans
+
+*Teskari geodezik masalani yechishda qaysi ma’lumotlar kerak?
++ Nuqtalarning koordinatalari
+= Xarita
+= Masshtab
+= Balans
+
+*Borib bo‘lmas masofalarni aniqlash uchun qanday usul qo‘llaniladi?
++ Poligon usuli
+= Direkt usul
+= Nivelirlash
+= Xarita chizish
+
+*Inshootning bevosita o‘lchab bo‘lmaydigan balandligini aniqlashda qaysi usul ishlatiladi?
++ Triangulyatsiya
+= Direkt o‘lchash
+= Dalnomer o‘lchovi
+= Kompas yordamida
+
+*III klass nivelirlash qanday aniqlikda amalga oshiriladi?
++ 10 mm gacha
+= 5 mm gacha
+= 20 mm gacha
+= 1 mm gacha
+
+*IV klass nivelirlashda qaysi asboblar ishlatiladi?
++ Texnik nivelirlar
+= Teodolitlar
+= Dalnomerlar
+= Kompaslar
+
+*III klass nivelirlash natijalarini qayta ishlashda asosiy maqsad nima?
++ Aniqlikni ta’minlash
+= Xarita chizish
+= Masshtabni aniqlash
+= Burchaklarni o‘lchash
+
+*Nivelirlashda asosiy nuqta nima?
++ Boshlang‘ich nuqta
+= Oxirgi nuqta
+= Xarita markazi
+= Balans nuqtasi
+
+*Texnik nivelirlash jurnalida nimalar qayd etiladi?
++ O‘lchash natijalari, balandliklar
+= Xarita nomi
+= Asbob turi
+= O‘lchovchi ismi
+
+*Loyiha planini tuzishda qaysi ma’lumotlar ishlatiladi?
++ Geodezik o‘lchash natijalari
+= Xarita
+= Masshtab
+= Burchaklar
+
+*Teodolit syomka materiallarini qayta ishlash nima?
++ Natijalarni hisoblash va tahlil qilish
+= Asbobni sozlash
+= Xarita chizish
+= Masshtabni aniqlash
+
+*Kvadratlarga bo‘lib nivelirlashda nima aniqlanadi?
++ Maydonning har bir qismi balandligi
+= Xarita nomi
+= Masshtab
+= Burchaklar
+
+*Taxeometrik syomka uchastkasi plani nima?
++ Koordinata to‘riga asoslangan relef va konturlarni chizish
+= Xarita chizish
+= Masshtab
+= Burchaklar
+
+*Poligon yopilishi uchun qanday shart bajarilishi kerak?
++Boshlang‘ich va oxirgi nuqtalar bir joyda bo‘lishi
+= Burchaklar teng bo‘lishi
+= Masshtab bir xil bo‘lishi
+= Balandliklar teng bo‘lishi
+
+*Teodolitni tekshirish jarayonida nimaga e’tibor beriladi?
++ Optik va mexanik qismlarning aniqligi
+= Faqat optik qism
+= Faqat mexanik qism
+= Faqat lazer qismi
+
+*Burchak o‘lchashda asosiy xatolik manbai nima?
+= Asbobning noto‘g‘ri sozlanganligi
+= Ob-havo sharoiti
+= O‘lchovchi xatolari
++ Barchasi
+
+*Dalnomer yordamida o‘lchashda qaysi xatoliklar yuzaga kelishi mumkin?
+= Asbobni noto‘g‘ri tutish
+= Ob-havo sharoiti
+= Hisoblashdagi xatolar
++ Barchasi
+
+*Geodezik tayanch shaxobchalari nimani anglatadi?
++ O‘lchash uchun belgilangan punktlar
+= Xarita elementlari
+= Asboblar
+= Masshtablar
+
+*Nivelirlashda ishlatiladigan asosiy o‘lchov birlik nima?
++ Metr
+= Kilometr
+= Santimetr
+= Millimetr
+
+*Nivelirlashda nisbiy balandlikni aniqlash uchun nima ishlatiladi?
++ Tekislikda ko‘tarilish yoki pasayish o‘lchovi
+= Yo‘nalish
+= Masshtab
+= Burchak
+
+*Absolyut balandlikni aniqlashda nimalarga murojaat qilinadi?
++ Dengiz sathi
+= Yer markazi
+= Poligon yopilishi
+= Burchaklar yig‘indisi
+
+*Koordinata to‘rini tuzishda qaysi nuqtalar ishlatiladi?
++ Tayanch punktlar
+= Burchaklar
+= Masshtablar
+= Xarita elementlari
+
+*Tavsilotlarni tushirishda asosiy maqsad nima?
++ Xarita yoki plan yuzasida detallarning ko‘rsatilishi
+= Balansni hisoblash
+= Masshtabni oshirish
+= Burchaklarni aniqlash
+
+*Teodolit yo‘li materiallarini qayta ishlashda nimaga e’tibor beriladi?
++ O‘lchash natijalarining aniqligi
+= Xarita chizish
+= Asbobni sozlash
+= Masshtabni aniqlash
+
+*Taxeometrik syomka jurnalida qayd etiladigan ma’lumotlar qaysilar?
++ Punktlar koordinatalari, balandliklar va o‘lchash natijalari
+= Xarita nomi
+= Asbob turi
+= O‘lchovchi shaxsning ismi
+
+*Texnik nivelirlash jurnalida qanday ma’lumotlar yoziladi?
++ O‘lchash natijalari va balandliklar
+= Xarita nomi
+= Asbob turi
+= O‘lchovchi ismi
+
+*Maydon yuzalarini aniqlashda mexanik usul nima?
++ Maxsus asboblar yordamida yuzani o‘lchash
+= Matematik hisoblash
+= Xarita chizish
+= Tasodifiy o‘lchash
+
+*Maydon yuzalarini aniqlashda grafik usul qanday amalga oshiriladi?
++ Xarita yoki plandagi maydonni o‘lchash
+= Matematik formulalar
+= Elektron asboblar yordamida
+= Tasodifiy o‘lchash
+
+*Analitik usulda maydon yuzasi qanday hisoblanadi?
++ Matematik formulalar asosida
+= Xarita chizish orqali
+= Asbob yordamida o‘lchash
+= Tasodifiy
+
+*Planimetr nima uchun ishlatiladi?
++ Maydonni aniqlash uchun
+= Masofani o‘lchash uchun
+= Burchak o‘lchash uchun
+= Balandlikni aniqlash uchun
+
+*Masshtabning aniqligi nimaga bog‘liq?
++ Asbob, usul va o‘lchash sharoitlariga
+= Faqat asbobga
+= Faqat ob-havoga
+= Faqat o‘lchovchi kishiga
+
+*Poligon yopilishi xatosi nima?
++ Poligonning boshlang‘ich va oxirgi nuqtalari orasidagi farq
+= Xarita o‘lchami
+= Burchaklar yig‘indisi
+= Balandlik o‘zgarishi
+
+*Poligonni yopish uchun nima qilinadi?
++ Xatoliklarni taqsimlash va balanslash
+= Xarita chizish
+= O‘lchov asboblarini sozlash
+= Masshtabni o‘zgartirish
+
+*Yerning shakli qanday geodeziyada hisobga olinadi?
++ Ellipsoid
+= Sfera
+= Tekislik
+= Kub
+
+*Yerning kattaligi qanday birlikda o‘lchanadi?
++ Kilometr va metr
+= Litr va kilogramm
+= Gradus va minut
+= Sekund va soat
+
+*Masofa o‘lchashda Yerning egri yuzasi qanday ta’sir ko‘rsatadi?
++ O‘lchashda kichik xatolik kiritadi
+= Umuman ta’sir qilmaydi
+= Aniqlikni oshiradi
+= O‘lchashni imkonsiz qiladi
+
+*Geodezik proyeksiyalar nima?
++ Yer yuzasining tekislikka ko‘chirilishi
+= O‘lchov asboblari
+= Xarita turlari
+= Burchak o‘lchash usullari
+
+*Geodeziyada proyeksiyalash usullari qaysilar?
++ Koniya, silindr, tekislik proyeksiyalari
+= To‘g‘ri, teskari
+= Elektron, mexanik
+= Nivelirlash, poligon
+
+*Koordinata sistemasi nima?
++ Nuqtalar joylashuvini ifodalash usuli
+= O‘lchov asboblari
+= Xarita nomlari
+= Masshtablar
+
+*Fazoviy koordinatalar qanday o‘lchanadi?
++ X, Y, Z o‘qlar bo‘yicha
+= Faqat X va Y bo‘yicha
+= Faqat balandlikda
+= Faqat yo‘nalishda
+
+*Tekislikda koordinata sistemasi qanday bo‘ladi?
++ X va Y o‘qlar asosida
+= Faqat X o‘qi
+= Faqat Y o‘qi
+= Uch o‘qli
+
+*Balandlik sistemi nima?
++ Nuqtaning vertikal koordinatasi
+= Yo‘nalish
+= Masshtab
+= Xarita turi
+
+*Joylarda chiziqlarni orientirlash nima?
++ Chiziq yo‘nalishini belgilash
+= O‘lchash asboblarini sozlash
+= Xarita chizish
+= Masshtabni oshirish
+
+*Haqiqiy azimut nima?
++ Geografik shimolga nisbatan yo‘nalish burchagi
+= Magnit shimolga nisbatan
+= G‘arb yo‘nalishi
+= Janub yo‘nalishi
+
+*Magnit azimut nima?
++ Magnit shimolga nisbatan yo‘nalish burchagi
+= Haqiqiy shimolga nisbatan
+= Sharq yo‘nalishi
+= G‘arb yo‘nalishi
+
+*Direksion burchak nima?
++ Yo‘nalishning referensiyalangan burchagi
+= Xarita nomi
+= Balans qiymati
+= Masshtab o‘lchami
+
+*Rumb nima?
++ Yo‘nalish burchagining boshqa ko‘rinishi
+= Xarita turi
+= Burchak turi
+= Balans turi
+
+*Haqiqiy va magnit azimutlar orasidagi bog‘liqlik qanday ifodalanadi?
++ Haqiqiy azimut = magnit azimut + magnit og‘ish
+= Haqiqiy azimut = magnit azimut – magnit og‘ish
+= Ular bir xil
+= Farqi yo‘q
+
+*To‘g‘ri geodezik masala qanday yechiladi?
++ Masofa va yo‘nalish ma’lum bo‘lganda nuqtaning koordinatalarini topish
+= Nuqtalar orasidagi masofani topish
+= Xarita chizish
+= Balansni aniqlash
+
+*Teskari geodezik masala qanday yechiladi?
++ Nuqtalarning koordinatalari ma’lum bo‘lganda masofa va yo‘nalishni topish
+= Masshtabni aniqlash
+= Burchak o‘lchash
+= Balansni oshirish
+
+*Masshtab nima?
++ Xaritadagi masofa va haqiqiy masofa nisbati
+= Balans
+= Burchak o‘lchami
+= Balandlik
+
+*Masshtab aniqligi nimaga bog‘liq?
++ Asbob va usul aniqligiga
+= Faqat xarita o‘lchamiga
+= Faqat balandlikka
+= Faqat o‘lchovchi kishiga
+
+*Plan, karta va profil o‘rtasidagi farq nima?
++ Plan kichik hududni, karta katta hududni ko‘rsatadi, profil vertikal kesim
+= Hammasi bir xil
+= Plan faqat balandlikni ko‘rsatadi
+= Karta faqat yo‘llarni ko‘rsatadi
+
+*Topografik karta va planlarda relef qanday tasvirlanadi?
++ Gorizontallar yordamida
+= Rumblar yordamida
+= Masshtab yordamida
+= Direksion burchaklar bilan
+
+*Topografik kartadan nuqtalar koordinatalarini qanday aniqlash mumkin?
++ Koordinata to‘ridan foydalangan holda
+= Masshtabni o‘zgartirib
+= Xarita o‘lchamidan kelib chiqib
+= Burchak o‘lchash orqali
+
+*Yo‘nalishlarning haqiqiy va magnit azimutlarini aniqlashda nima hisobga olinadi?
++ Magnit og‘ish va meridianlar yaqinlashishi
+= Masshtab va balandlik
+= Burchak va o‘lchovchi xatolari
+= Xarita turi
+
+*Topografik karta va planlar bo‘yicha yechiladigan masalalar qaysilar?
++ Nuqtalar koordinatalarini aniqlash, masofa va burchaklarni o‘lchash
+= Faqat xarita chizish
+= Faqat masshtabni aniqlash
+= Faqat balandlik o‘lchash
+
+*Maydon yuzasini analitik usul bilan aniqlashda nimadan foydalaniladi?
++ Matematik formulalar va koordinatalar
+= Xarita ko‘rish
+= Asboblar yordamida o‘lchash
+= Tasodifiy o‘lchash
+
+*Maydon yuzasini grafik usul bilan aniqlashda qanday jarayon amalga oshiriladi?
++ Xarita yoki plandagi maydonni chizma orqali o‘lchash
+= Matematik hisoblash
+= Elektron asboblar yordamida
+= Tasodifiy o‘lchash
+
+*Maydon yuzasini mexanik usul bilan aniqlashda qanday asbob ishlatiladi?
++ Planimetr
+= Teodolit
+= Nivelir
+= Dalnomer
+
+
+*Geodezik o‘lchashlarda aniqlik nimaga bog‘liq?
++ Asbob va usulning aniqligi hamda o‘lchash sharoitlari
+= Faqat asbobga
+= Faqat o‘lchovchi kishiga
+= Faqat ob-havoga
+
+*O‘lchash xatoliklari qaysi turlarga bo‘linadi?
++ Sistematik va tasodifiy
+= Faqat tasodifiy
+= Faqat sistematik
+= Umuman bo‘lmaydi
+
+*Gorizontal burchak o‘lchashda qanday asbob ishlatiladi?
++ Teodolit
+= Nivelir
+= Dalnomer
+= Kompas
+
+*Burchak o‘lchash asboblarining asosiy qismlari nimalar?
++ Optik, mexanik va o‘lchov qismlari
+= Faqat optik qism
+= Faqat mexanik qism
+= Faqat lazer qismi
+
+*Elektron va lazerli geodezik asboblarning afzalligi nima?
++ O‘lchash tezligi va aniqligi
+= Faqat ko‘rish uchun
+= Faqat masofa o‘lchash uchun
+= Faqat burchak o‘lchash uchun
+
+*Burchak o‘lchash usullariga qaysilar kiradi?
++ To‘g‘ri, teskari va yopiq poligon usullari
+= Faqat to‘g‘ri
+= Faqat teskari
+= Faqat yopiq poligon
+
+*Teodolitni tekshirish va sozlashda nimaga e’tibor beriladi?
++ Asbobning aniqligi va sozlamalari
+= Faqat optik qism
+= Faqat mexanik qism
+= Faqat lazer qismi
+
+*Chiziq uzunligini o‘lchashda qanday usullar mavjud?
++ To‘g‘ridan-to‘g‘ri, dalnomer yordamida
+= Faqat dalnomer yordamida
+= Faqat to‘g‘ridan-to‘g‘ri
+= Faqat elektron usulda
+
+*Dalnomer orqali chiziq uzunligini o‘lchash qanday amalga oshiriladi?
++ Optik asbob yordamida
+= Mexanik o‘lchash
+= Xarita chizish
+= Matematik hisoblash
+
+*Geodezik tayanch shaxobchalari qanday maqsadda ishlatiladi?
++ O‘lchash nuqtalarini belgilash uchun
+= Xarita chizish uchun
+= Masshtabni aniqlash uchun
+= Burchak o‘lchash uchun
+
+*Nuqtalarning nisbiy balandligini aniqlash qanday usul bilan amalga oshiriladi?
++ Nivelirlash yordamida
+=Teodolit yordamida
+= Dalnomer yordamida
+= Kompas yordamida
+
+*Absolyut balandlik nima?
++ Nuqtaning dengiz sathidan balandligi
+= Nuqtaning yer markazidan masofasi
+= Poligon yopilishi
+= Xarita masshtabi
+
+*Masshtab bo‘yicha masala yechishda asosiy tushuncha nima?
++ Xarita va haqiqiy masofalar nisbati
+= Burchaklar yig‘indisi
+= Balans qiymati
+= Balandlik o‘lchash
+
+*O‘rta nuqta koordinatalarini topishda qaysi usul qo‘llaniladi?
++ Arifmetik o‘rtacha
+= Geometrik o‘rtacha
+= Masshtab o‘zgartirish
+= Direksion burchak
+
+*Yo‘nalishlarni orientirlashda qaysi asbob ishlatiladi?
++ Kompas
+= Teodolit
+=Nivelir
+= Dalnomer
+
+*Haqiqiy azimutni aniqlash uchun nima kerak?
++ Magnit azimut va magnit og‘ish
+= Xarita masshtabi
+= Balandlik o‘lchami
+= Poligon yopilishi
+
+*Burchak o‘lchashda xatoliklarni kamaytirish uchun nima qilish kerak?
++ Asbobni tekshirish va sozlash
+= Tez-tez o‘lchash
+= Faqat elektron asbob ishlatish
+= Burchaklarni kiritmaslik
+
+*Nivelirlashda balandliklarni aniqlash uchun qaysi birlik ishlatiladi?
++ Metr
+= Kilometr
+= Santimetr
+= Millimetr
+
+*Poligon yopilishi natijasida paydo bo‘ladigan xatolik qanday kamaytiriladi?
++ Balanslash usullari yordamida
+= Xarita o‘lchamini o‘zgartirib
+= O‘lchash tezligini oshirib
+= Burchaklarni o‘zgartirib
+
+*Teodolit yo‘li materiallarini qayta ishlashda asosiy vazifa nima?
++ O‘lchash natijalarini hisoblash va tahlil qilish
+= Xarita chizish
+= Masshtabni aniqlash
+= Burchaklarni aniqlash
+
+*Taxeometrik syomka jurnalida ko‘rsatiladigan asosiy ma’lumot nima?
++ Punktlar koordinatalari va balandliklari
+= Xarita nomi
+= Asbob turi
+= O‘lchovchi shaxsning ismi
+
+*Maydon yuzasini aniqlashda planimetr qanday ishlatiladi?
++ Xarita yuzasini o‘lchash uchun
+= Masofa o‘lchash uchun
+= Burchak o‘lchash uchun
+= Balandlikni aniqlash uchun
+
+*Texnik nivelirlashda qanday asbob ishlatiladi?
++ Nivelir
+= Teodolit
+= Dalnomer
+= Kompas
+
+*Maydonni aniqlashda grafik usul qanday ishlaydi?
++ Xarita bo‘yicha yuzani o‘lchash
+= Matematik hisoblash
+= Elektron asbob yordamida
+= Tasodifiy o‘lchash
+
+*Burchak o‘lchashda asosiy xatolik manbai nima?
+= Asbobning noto‘g‘ri sozlanganligi
+= Ob-havo sharoiti
+= O‘lchovchi xatolari
++ Barchasi
+
+*Geodezik proyeksiyalarda asosiy maqsad nima?
++ Yer yuzasining tekislikka ko‘chirilishi
+= O‘lchov asboblari ishlab chiqarish
+= Xarita chizish
+= Masshtabni oshirish
+
+
+*Fazoviy koordinatalarda nechta o‘q bor?
++ Uchta: X, Y, Z
+= Ikkita: X, Y
+= Bitta: Z
+= To‘rt
+
+*Geodeziyada masshtabni qanday aniqlash mumkin?
++ Xarita va haqiqiy masofa nisbati orqali
+= Balandlik o‘lchovi orqali
+= Burchak o‘lchovi orqali
+= O‘lchovchi xatolari orqali
+
+*Direksion burchak va poligonning ichki burchaklari o‘rtasidagi bog‘liqlik qanday?
++ Direksion burchaklar ichki burchaklar yig‘indisiga ta’sir qiladi
+= Ularda bog‘liqlik yo‘q
+= Masshtabga bog‘liq
+= Xarita o‘lchamiga bog‘liq
+
+*Nuqtaning geografik koordinatalari nimani anglatadi?
++ Yer yuzasidagi nuqtaning joylashuvi graduslarda
+= Masshtab o‘lchami
+= Balans qiymati
+= Burchak turi
+
+*Koordinata to‘rini tuzishda nimalarga e’tibor beriladi?
++ Tayanch nuqtalarning aniqligi va joylashuvi
+= Xarita o‘lchami
+= Burchaklarning o‘lchami
+= Masshtab
+
+*Topografik kartada relef qanday tasvirlanadi?
++ Gorizontallar yordamida
+= Rumb yordamida
+= Masshtab yordamida
+= Direksion burchaklar bilan
+
+*Maydon yuzasini mexanik usulda aniqlashda nima ishlatiladi?
++ Planimetr
+= Teodolit
+= Nivelir
+= Dalnomer
+
+*Rumb deb nimaga aytiladi?
++Rumb-boshlang’ich yo’nalishning shimoliy va janubiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 90° gacha o’lchanadi
+=Rumb-boshlang’ich yo’nalishning shimoliy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 180° gacha o’lchanadi
+=Rumb-boshlang’ich yo’nalishning  janubiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 270° gacha o’lchanad
+=Rumb-boshlang’ich yo’nalishning sharqiy va g’arbiy tomoni bilan chiziq orasidagi burchakdir; u 0 dan 360° gacha o’lchanadi
+
+*Globus deb nimaga aytiladi?
++Globus yer sharining sferik yuzadagi tasviri hisoblanadi
+=Globus yer sharining fazoviy yuzadagi tasviri hisoblanadi
+=Globus yer sharining astronomik yuzadagi tasviri hisoblanadi
+=Globus yer sharining tekis yuzadagi tasviri hisoblanadi
+
+*Globusda er yuzidagi masofalar qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Globusda er sharidagi burchaklar qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Globusda er sharidagi obyektlar maydoni qanday tasvirlanadi?
++Bir xilda
+=Har-xilda
+=Konturli boshqa xilda
+=Chiziqli boshqa xilda
+
+*Karta deb nimaga aytiladi?
++Karta - yer yuzining ellipsoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining tekis sirtdagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining geoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining ellipsoid sirtidagi vertikal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+
+*Karta deb nimaga aytiladi
++Karta - yer yuzining ellipsoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining tekis sirtdagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining geoid sirtidagi gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Karta - yer yuzining ellipsoid sirtidagi vertikal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+
+*Plan deb nimaga aytiladi?
++ Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan gorizontal proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan qiyalik proyeksiyasining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan hajmiy proyeksiya-sining qog’ozdagi kichraytirilgan tasviridir
+=Plan - yer yuzining yassi deb qabul qilingan bo’lagining tekis sathiy yuzaga tushirilgan vertikal proyeksiya-sining qog’ozdagi kichraytiril-gan tasviridir
+
+*Topografik kartalarning matematik elementlari keltirilgan variantni ko’rsating?
++Kartografik to’r, masshtab va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef, siyosiy-ma’muriy va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef, gidrografiya va nomenklatura elementlaridan iborat
+=Kartografik to’r, masshtab, relyef va nomenklatura elementlari-dan iborat
+
+*Topografik kartalarning geografik elementlari keltirilgan variantni ko’rsating?
++ Relyefi, gidrografiyasi, o’simlik va tuproq ko’rsatkichlari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlardan iborat.
+=Relyefi, gidrografiyasi, o’simlik va tuproq ko’rsatkichlari va aholi yashaydigan punkt elementlaridan ibora
+=Relyefi, o’simlik va tuproq ko’rsatkichlari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlardan iborat.
+=Gidrogra-fiyasi, o’simlik va tuproq ko’rsatkich-lari, aholi yashaydigan punktlar va siyosiy-ma’muriy elementlar-dan iborat
+
+*Topografik kartalarda yuzalar qaysi usullar bilan aniqlanadi?
++Grafik, analitik, geometric va mexani
+=Grafik, analitik, matematik va mexanik
+=Grafik, analitik, fizik va mexani
+=Grafik, analitik, geografik va mexanik
+
+*Topografik kartalarda burchaklar qaysi asbob bilan aniqlanadi?
++Transportir
+=Teodolit
+=Nivelir
+=Paletka
+
+*Joylarda burchaklar qaysi asbob bilan aniqlanadi
++ Teodolit
+=Transportir
+=Nivelir
+=Paletka
+
+*Topografik kartalarda yuzalar mexanik usulda qaysi asbob bilan aniqlanadi?
++Planimetr
+=Teodolit
+=Transportir
+=Nivelir
+
+*Paletkalar yordamida yuza aniqlash qaysi usulga kiradi?
++Grafik usulg
+=Geodezik usulga
+=Analitik usulga
+=Mexanik usulga
+
+*Planimetr yordamida yuzani aniqlash qaysi usulga kiradi?
++Mexanik.
+=Analitik
+=Grafik.
+=Grafo-mexanik.
+
+*Topografik planlar masshtabini ko’rsating?
++1:500, 1:1000, 1:2000 va 1:5000
+=1:1000000 va undan kichik
+=1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=Barcha  masshtablar-da
+
+*Topografik kartalar masshtabini ko’rsating?
++1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=1:1000000 va undan kichik
+=Barcha  masshtablarda
+=1:500, 1:1000, 1:2000 va 1:5000
+
+*Geografik kartalar masshtabini ko’rsating?
++1:1000000 va undan kichi
+=1:10000, 1:25000, 1:50000, 1:100000, 1:200000, 1:300000 va 1:500000
+=Barcha  masshtablarda
+=1:500, 1:1000, 1:2000 va 1:5000
+
+*Masshtab turlarini ayting?
++Sonli, so’zli, chiziqli va ko’ndalang masshtab
+=Yuzali, so’zli, chiziqli va ko’ndalang masshtab
+=Vertikal, so’zli, chiziqli va ko’ndalang masshtab
+=Gorizontal, so’zli, chiziqli va ko’ndalang masshtab
+
+*1:10000 masshtabini aniqligi qancha?
++ Aniqligi 1,00m.
+=Aniqligi 0,10m.
+=Aniqligi 0,01m
+=Aniqligi 10,0m.
+
+*1:25000 masshtabini aniqligi qancha
++Aniqligi 2,50m.
+=Aniqligi 0,25m.
+=Aniqligi 0,025m.
+=Aniqligi 25,0m.
+
+*1:50000 masshtabini aniqligi qancha?
++Aniqligi 5,00m.
+=Aniqligi 0,50m
+=Aniqligi 0,050m.
+=Aniqligi 50,0m.
+
+*1:100000 masshtabini aniqligi qancha?
++Aniqligi 10,00m.
+=Aniqligi 0,100m
+=Aniqligi 0,010m
+=Aniqligi 100,0m.
+
+*1:5000 masshtabli planlar planlarning qaysi turiga kiradi?
++Yirik masshtabli.
+=O’rta masshtabli.
+=Kichik masshtabli.
+=Yirik  va  o’rta mas-shtabli.
+
+*Masshtabi 1:5000 va undan yirik bulsa bu?
++Topografik plan.
+=Topografik karta.
+=Geografik karta.
+=Obzor topografik karta.
+
+*Magnit azimutni qaysi asbob bilan o‘lchanadi?
+=Teodolit
+=Nivelir
++ Kompas
+= Ruletka
+
+*Direksion burchak qaysi nuqtadan o‘lchanadi?
+= Janubd
+= Sharqdan
++ Shimoldan
+= G‘arbdan
+
+*Rumb nechta kvadrantga bo‘linadi?
+= 2
+= 3
++ 4
+= 6
+
+*Magnit og‘ish nima?
+= Meridianlar farqi
++ Haqiqiy va magnit meridian orasidagi burchak
+= Azimut
+= Rumb
+
+*Fazoviy koordinatalar nechta o‘qdan iborat?
+= 1
+= 2
++ 3
+= 4
+
+*Tekislik koordinata sistemasida asosiy o‘qlar?
+= X va Z
+= Y va Z
++ X va Y
+= R va φ
+
+*Absolyut balandlik nimaga nisbatan olinadi?
+= Yer markaziga
++ O‘rtacha dengiz sathiga
+= Nuqtaga
+= Ellipsoidga
+
+*Geodezik proyeksiya nima?
++ Yer sirtini tekislikka matematik o‘tkazish
+= Yer ichki tuzilishi
+= Atmosfera harorati
+= Tuproq tarkibi
+
+*Silindrik proyeksiya qaysi hududda qulay?
+= O‘rta kengliklar
++ Ekvator atrofida
+= Qutblar atrofida
+= Tropiklar
+
+*Konus proyeksiyasi qayerda qo‘llanadi?
+= Tropiklarda
++ O‘rta kengliklarda
+= Ekvator atrofida
+=Qutblarda
+
+*Masshtabning aniqligi nimaga bog‘liq?
+= Asbobga
+= Masofaga
+= O‘lchov usuliga
++ Barchasiga
+
+*Plan nima?
++ Yer sirtining kichik hududining chizmasi
+= Butun Yer yuzasi xaritasi
+= Atmosfera modeli
+= Suv resurslari xaritasi
+
+*Karta va planlarning nomenklaturasi nimani bildiradi?
+= Nomi va tavsifi
++ Chizma elementlari va belgilar tizimi
+= Faqat nomi
+= Faqat o‘lchovlar
+
+*Joy relefi qanday tasvirlanadi?
+= Faqat konturlar bilan
++ Tekislikda chiziqlar va balandliklar bilan
+= Faqat balandliklar bilan
+= Faqat rasmda
+
+*Topografik karta va planlar bo‘yicha yechiladigan masalalar qaysilar?
+= Masofa o‘lchash
+= Yo‘nalish aniqlash
+= Maydon aniqlash
++ Barchasi
+
+*Maydon yuzalarini aniqlash usullaridan biri?
+= Mexanik usul
+= Grafik usul
+= Analitik usul
++ Barchasi
+
+*Maydon yuzasini planimetr yordamida qanday aniqlanadi?
++ O‘lchovchi asbob yordamida yuzani chizma ustida o‘lchash
+= Matematik hisoblash orqali
+= Gorizontallar bo‘yicha
+= Masshtabda kamaytirish orqali
+
+*Geodezik o‘lchashlar aniqligi nimaga bog‘liq?
++ Asboblar sifati va o‘lchash usuli
+= Faqat ob-havo
+= O‘lchovchi kishining yoshi
+= Faqat masofa
+
+*O‘lchash xatoliklari nima?
+= To‘g‘ri natijalar
++ O‘lchashda yuzaga keladigan kamchiliklar
+= Masshtablar
+= Balanslar
+
+*Gorizontal burchakni o‘lchashda qaysi asbob ishlatiladi?
+= Nivelir
++ Teodolit
+= Dalnomer
+= Kompas
+
+*Teodolitning asosiy qismlari qaysilar?
++ Optik asbob, gorizontal aylana, vertikal aylana
+= Balans, ko‘zgular, raqamlar
+= Kompas, dalnomer, o‘lchovchi asbob
+= Kamera, lazer, kompas
+
+*Elektron geodezik asboblar qanday ishlaydi?
+= Optik ko‘rish orqali
++ Elektr signal orqali o‘lchashlarni amalga oshiradi
+= Mexanik tarzda
+= Kompas yordamida
+
+*Lazerli geodezik asboblar nima uchun ishlatiladi?
+= Burchak o‘lchash uchun
++ Masofani aniq o‘lchash uchun
+= Balans o‘lchash uchun
+= Relyefni chizish uchun
+
+*Burchak o‘lchash usullaridan qaysi biri ko‘proq ishlatiladi?
+= To‘g‘ri burchak o‘lchash
+= Gorizontal burchak o‘lchash
+= Vertikal burchak o‘lchash
++ Barcha burchak o‘lchash usullari

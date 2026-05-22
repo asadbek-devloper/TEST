@@ -1,0 +1,113 @@
+/* Zamonaviy To'q (Dark Premium) dizayn */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    /* Ko'zni charchatmaydigan chuqur to'q gradient fon */
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #f8fafc;
+}
+
+/* Markaziy test kartasi */
+.quiz-container {
+    background-color: #1e293b; /* To'q kulrang mat ko'rinish */
+    padding: 35px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    max-width: 500px;
+    width: 92%;
+    border: 1px solid rgba(255, 255, 255, 0.05); /* Nozik chegara */
+    box-sizing: border-box;
+}
+
+/* Savol matni */
+h2 {
+    margin-top: 0;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 600;
+    margin-bottom: 25px;
+    border-left: 4px solid #6366f1; /* Savol yonidagi binafsha chiziq */
+    padding-left: 12px;
+}
+
+/* Variantlar bloki */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Variant tugmalari */
+.btn {
+    padding: 16px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    border: 2px solid #334155;
+    border-radius: 16px;
+    background-color: #334155;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    text-align: left;
+}
+
+/* Sichqoncha variant ustiga kelganda */
+.btn:hover {
+    background-color: #475569;
+    border-color: #6366f1; /* Neon binafsha chegara */
+    color: #ffffff;
+    transform: translateX(4px); /* O'ngga biroz siljish effekti */
+}
+
+/* To'g'ri javob bosilganda (Neon Yashil) */
+.btn.correct {
+    background-color: #065f46 !important;
+    border-color: #34d399 !important;
+    color: #34d399 !important;
+    font-weight: 600;
+}
+
+/* Noto'g'ri javob bosilganda (Neon Qizil) */
+.btn.wrong {
+    background-color: #7f1d1d !important;
+    border-color: #f87171 !important;
+    color: #f87171 !important;
+}
+
+/* Javob berilgach tugmalarni bloklash */
+.disabled {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* To'g'ri javob doim yorqin turadi */
+.disabled.correct {
+    opacity: 1;
+}
+
+/* Keyingi savol tugmasi */
+.next-btn {
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); /* Yorqin tugma */
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: none;
+    float: right;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+}
